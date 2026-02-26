@@ -1,0 +1,83 @@
+database:
+  type: "mysql"
+  sqlite-file: "bans.db"
+  mysql:
+    host: "51.91.98.154"
+    port: 3306
+    database: "s13_ban5"
+    username: "u13_6txsZpHVnS"
+    password: "hKo36K2e2^.CpMR=GglNIGlP"
+    ssl: false
+
+discord:
+  enabled: true
+  token: "MTQ2ODk3MTczMzM4NDk1Mzg5Ng.GzSJfk.BV8AEgPwr-C-sV_ABQyqBAC5utdsHYbhQGNiJQ"
+  channel-id: "1470471240677458026"
+  embed-color: "#FF0000"
+
+proxy:
+  enabled: false
+  sync-method: "plugin-messaging"
+
+messages:
+  prefix: "&8[&cAotPunishment&8] &r"
+  ban-success: "&aLe joueur &e{player} &aa été banni avec succès !"
+  ban-broadcast: "&c{player} &fa été banni par &c{staff} &fpour &e{reason}"
+  ban-message: |
+    &c&l⚠ Vous avez été banni ⚠
+    
+    &fStaff: &e{staff}
+    &fRaison: &e{reason}
+    &fDurée: &e{duration}
+    &fExpiration: &e{expires}
+    
+    &7Si vous pensez que c'est une erreur, faites un ticket sur notre Discord.
+  unban-success: "&aLe joueur &e{player} &aa été débanni !"
+  unban-not-banned: "&cCe joueur n'est pas banni."
+  mute-success: "&aLe joueur &e{player} &aa été mute avec succès !"
+  mute-broadcast: "&c{player} &fa été mute par &c{staff} &fpour &e{reason}"
+  mute-message: |
+    &c&l⚠ Vous avez été mute ⚠
+    &fStaff: &e{staff}
+    &fRaison: &e{reason}
+    &fDurée: &e{duration}
+    &7Expire dans: &e{expires}
+  unmute-success: "&aLe joueur &e{player} &aa été unmute !"
+  unmute-not-muted: "&cCe joueur n'est pas mute."
+  player-muted: "&cVous êtes mute ! Expire dans: &e{time}"
+  player-not-found: "&cJoueur introuvable."
+  no-permission: "&cVous n'avez pas la permission."
+  invalid-duration: "&cDurée invalide. Exemples: 1d, 2h, 30m, permanent"
+  usage-ban: "&cUsage: /ban <joueur> <durée> <raison>"
+  usage-report: "&cUsage: /report <joueur> <raison>"
+  report-self: "&cVous ne pouvez pas vous signaler vous-même !"
+  report-success: "&aVotre signalement contre &e{player} &aa bien été envoyé."
+  report-broadcast: |
+    &8&m----------------------------------------
+    &c&lSIGNALEMENT
+    &7De: &e{reporter}
+    &7Cible: &6{reported}
+    &7Raison: &f{reason}
+    &8&m----------------------------------------
+  gui-reports-title: "&8Liste des Reports"
+  gui-mute-title: "&8Gestion des Mutes"
+  gui-title: "&8Gestion des Bans"
+
+preset-durations:
+  - "1h"
+  - "6h"
+  - "1d"
+  - "7d"
+  - "30d"
+  - "permanent"
+
+preset-reasons:
+  - "Triche/Hack"
+  - "Comportement toxique"
+  - "Spam"
+  - "Publicité"
+
+settings:
+  async-checks: true
+  debug: false
+  date-format: "dd/MM/yyyy HH:mm:ss"

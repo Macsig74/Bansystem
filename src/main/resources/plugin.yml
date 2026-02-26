@@ -1,0 +1,104 @@
+name: AotPunishment
+version: '${project.version}'
+main: fr.banplugin.AdvancedBanSystem
+api-version: '1.21' # Compatible avec les dernières versions
+author: Macsig74
+description: Système de ban complet optimisé pour Folia avec GUI et Discord.
+
+
+
+folia-supported: true
+
+
+softdepend: [voicechat]
+
+commands:
+  ban:
+    description: Bannir un joueur
+    usage: /ban <joueur> <durée> <raison>
+    permission: bansystem.ban
+    aliases: [tempban]
+  unban:
+    description: Débannir un joueur
+    usage: /unban <joueur>
+    permission: bansystem.unban
+    aliases: [pardon]
+  banip:
+    description: Bannir une adresse IP
+    usage: /banip <ip|joueur> <durée> <raison>
+    permission: bansystem.banip
+    aliases: [ipban]
+  unbanip:
+    description: Débannir une adresse IP
+    usage: /unbanip <ip>
+    permission: bansystem.unbanip
+    aliases: [pardonip]
+  kick:
+    description: Expulser un joueur
+    usage: /kick <joueur> <raison>
+    permission: bansystem.kick
+  mute:
+    description: Mute un joueur
+    usage: /mute <joueur> <durée> <raison>
+    permission: bansystem.mute
+    aliases: [tempmute]
+  unmute:
+    description: Unmute un joueur
+    usage: /unmute <joueur>
+    permission: bansystem.unmute
+  mutegui:
+    description: Ouvrir le GUI des mutes
+    usage: /mutegui
+    permission: bansystem.mutegui
+    aliases: [mutes]
+  report:
+    description: Signaler un joueur
+    usage: /report <joueur> <raison>
+    permission: bansystem.report
+    aliases: [signaler]
+  reports:
+    description: Voir les reports
+    usage: /reports
+    permission: bansystem.reports
+    aliases: [reportgui]
+  baninfo:
+    description: Voir les informations d'un ban
+    usage: /baninfo <joueur>
+    permission: bansystem.info
+    aliases: [checkban]
+  bangui:
+    description: Ouvrir le GUI de gestion des bans
+    usage: /bangui
+    permission: bansystem.gui
+    aliases: [bans, banlist]
+  bansystem:
+    description: Commande principale du plugin
+    usage: /bansystem <reload|help>
+    permission: bansystem.admin
+    aliases: [bs, absystem]
+
+permissions:
+  bansystem.*:
+    description: Accès à toutes les commandes
+    default: op
+    children:
+      bansystem.ban: true
+      bansystem.unban: true
+      bansystem.banip: true
+      bansystem.unbanip: true
+      bansystem.kick: true
+      bansystem.mute: true
+      bansystem.unmute: true
+      bansystem.mutegui: true
+      bansystem.report: true
+      bansystem.reports: true
+      bansystem.info: true
+      bansystem.gui: true
+      bansystem.admin: true
+      bansystem.bypass: true
+  bansystem.report:
+    description: Permission de signaler
+    default: true
+  bansystem.bypass:
+    description: Bypass les bans (utile pour les admins)
+    default: false
