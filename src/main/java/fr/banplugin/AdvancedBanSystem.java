@@ -23,7 +23,7 @@ public class AdvancedBanSystem extends JavaPlugin {
     public void onEnable() {
         instance = this;
 
-        
+
         getLogger().info("   AdvancedBanSystem v" + getDescription().getVersion() + "activé");
 
 

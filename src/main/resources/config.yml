@@ -2,17 +2,17 @@ database:
   type: "mysql"
   sqlite-file: "bans.db"
   mysql:
-    host: "51.91.98.154"
+    host:
     port: 3306
-    database: "s13_ban5"
-    username: "u13_6txsZpHVnS"
-    password: "hKo36K2e2^.CpMR=GglNIGlP"
+    database:
+    username:
+    password:
     ssl: false
 
 discord:
   enabled: true
-  token: "MTQ2ODk3MTczMzM4NDk1Mzg5Ng.GzSJfk.BV8AEgPwr-C-sV_ABQyqBAC5utdsHYbhQGNiJQ"
-  channel-id: "1470471240677458026"
+  token: ""
+  channel-id: ""
   embed-color: "#FF0000"
 
 proxy:
